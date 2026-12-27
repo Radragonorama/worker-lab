@@ -48,7 +48,7 @@ function App() {
       <p>{primes.join(", ")}</p>
 
       <h6>Время выполнения:</h6>
-      <p>{duration}</p>
+      <p>{duration} мс</p>
     </>
   );
 }
