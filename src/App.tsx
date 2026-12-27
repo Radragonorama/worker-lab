@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-import { findPrimes } from "./findPrimes";
+import { findPrimes } from "./features/prime-search/findPrimes";
 
 function App() {
   const [limit, setLimit] = useState(1000);
